@@ -65,3 +65,37 @@ padding: 15px;
 margin-top: 20px;
 border-radius: 10px;}
 
+/* Responsive Layout */
+* {box-sizing: border-box;}
+
+nav {flex-wrap: wrap;}
+
+/* Responsive Images */
+img {max-width: 100%;
+height: auto;}
+
+/* Responsive Tables */
+.table-container {overflow-x: auto;}
+
+table {width: 100%;}
+
+/* Tablet Design */
+@media (max-width: 1024px) {
+body {margin: 15px;}
+
+nav {gap: 10px;}}
+
+/* Mobile Design */
+@media (max-width: 600px) {body {margin: 10px;}
+
+nav {flex-direction: column;
+text-align: center;}
+
+nav a {padding: 10px;}
+h1 {font-size: 24px;}
+#quiz input[type="text"],
+button {width: 100%;
+font-size: 16px;}
+#quiz label {padding: 10px;}
+button {margin-top: 10px;}}
+
