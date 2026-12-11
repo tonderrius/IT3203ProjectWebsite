@@ -1,3 +1,5 @@
+alert("JavaScript is connected!");
+
 // Correct answers
 let answers = [
 "hypertext transfer protocol",
